@@ -1,0 +1,121 @@
+<! DOCTYPE html>
+<html>
+	<head> 
+		<title>jumper</title>
+		<style> 
+				#luna{    width: 120px;
+				height: 120px;
+				position: relative;
+				bottom: -133px;
+				left: -350px;
+				
+								}
+				#caja{
+				border: 7px solid brown;
+				border-radius: 30px;
+				width:50%;
+				height:50%;
+				
+				display: block;
+				margin-left: auto;
+				margin-right: auto;
+				margin-top: 140px;
+				margin-bottom: 164px;
+				overflow: hidden;
+				background-color:#00f8ff
+				}
+				
+				#grass{
+				
+				width:100%;
+				height:30%;
+				position: relative;
+				bottom: -118;
+}
+				
+				
+				
+				#claud{
+				height: 130.000;
+				width: 420.825;
+				position: relative; left:80;
+			
+				}
+				button{
+					height: 50px;
+					width:65px;
+					background-color: yellow;
+					box-shadow: 4px 8px gray;
+					border-radius: 12px;
+					border: 2px solid black;
+					color:white;
+					font-size:20px;
+					
+					
+					
+				}
+				button:hover{
+				background-color: orange;
+				
+				}
+				
+				
+
+							.jump {
+				animation: jumping 0.5s ease;
+			}
+
+			@keyframes jumping {
+				0% { transform: translateY(0); }
+				50% { transform: translateY(-100px); }
+				100% { transform: translateY(0); }
+			}
+				
+			#grad {
+  background-image: linear-gradient(to bottom right, navy, #168BFF);
+}
+				#title {color:white;
+				-webkit-text-stroke: 2px black;
+			font-size:60px;
+			position: absolute; left:430px; top:10px}
+    
+					
+				
+
+				
+		</style>
+	</head>
+	<body id="grad">
+	
+	<h1 id="title">Luna, the mini jumper!</h1>
+	
+	<div id=caja>
+				<img src="claude.gif" id="claud">
+				
+				<img src="Luna.ver01 (1).gif" id="luna"> 
+				<img src="New Piskel.gif" id="grass">
+		
+			
+	</div>
+					<button id="up" class="button" onclick="jump()" style="position: absolute; left:1300; top:400px;">Jump!</button>
+					<button id="right" class="button" onclick="right()" style="position: absolute; left:1350; top:450px;">R</button>
+					<button id="left" class="button" onclick="left()" style="position: absolute; left:1250; top:450px;">L</button>
+	</body>
+	<script>
+		
+			let luna = document.getElementById("luna");
+
+function right() {
+    luna.style.left = (parseInt(luna.style.left || -350) + 50) + "px";
+}
+function left() {
+    luna.style.left = (parseInt(luna.style.left || -350) - 50) + "px";
+}
+
+function jump() {
+    luna.classList.remove("jump");
+    void luna.offsetWidth;
+    luna.classList.add("jump");
+}
+	</script>
+</html>
